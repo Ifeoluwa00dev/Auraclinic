@@ -1,0 +1,58 @@
+[
+  {
+    "id": "APT-1001",
+    "serviceId": "gen-consult",
+    "doctorId": "dr-vance",
+    "date": "2026-06-22",
+    "timeSlot": "09:45",
+    "patientName": "John Doe",
+    "patientAge": 42,
+    "patientEmail": "patient@example.com",
+    "patientPhone": "+1 (555) 0192",
+    "reason": "Routine cardiovascular checkup and primary assessment.",
+    "status": "Confirmed",
+    "createdAt": "2026-06-20T13:11:27.162Z"
+  },
+  {
+    "id": "APT-1002",
+    "serviceId": "derm-exam",
+    "doctorId": "dr-chen",
+    "date": "2026-06-22",
+    "timeSlot": "11:15",
+    "patientName": "Emily Stark",
+    "patientAge": 29,
+    "patientEmail": "emily@example.com",
+    "patientPhone": "+1 (555) 0184",
+    "reason": "Mole examination on left upper shoulder back.",
+    "status": "Pending",
+    "createdAt": "2026-06-21T13:11:27.162Z"
+  },
+  {
+    "id": "APT-1003",
+    "serviceId": "dent-clean",
+    "doctorId": "dr-karim",
+    "date": "2026-06-23",
+    "timeSlot": "14:30",
+    "patientName": "Michael Scott",
+    "patientAge": 48,
+    "patientEmail": "michael@example.com",
+    "patientPhone": "+1 (555) 0177",
+    "reason": "Biannual dental cleaning and deep prophylaxis.",
+    "status": "Confirmed",
+    "createdAt": "2026-06-22T01:11:27.162Z"
+  },
+  {
+    "id": "APT-1004",
+    "serviceId": "gen-consult",
+    "doctorId": "dr-vance",
+    "date": "2026-06-17",
+    "timeSlot": "10:30",
+    "patientName": "Sarah Connor",
+    "patientAge": 35,
+    "patientEmail": "patient@example.com",
+    "patientPhone": "+1 (555) 0112",
+    "reason": "Wellness management consultation and baseline vitals assessment.",
+    "status": "Completed",
+    "createdAt": "2026-06-12T13:11:27.162Z"
+  }
+]

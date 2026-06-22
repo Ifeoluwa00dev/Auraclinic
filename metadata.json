@@ -1,0 +1,6 @@
+{
+  "name": "Aura Specialist Clinic",
+  "description": "A premium private specialist health practice offering advanced dermatology, dental, and general medicine services with online booking and active patient portals.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,11 @@
+[
+  {
+    "id": "CON-001",
+    "name": "Arthur Dent",
+    "email": "galaxy@example.com",
+    "phone": "+1 (555) 4242",
+    "message": "Do you accept Blue Cross Blue Shield insurance plans for dermatological screenings?",
+    "createdAt": "2026-06-22T12:11:27.162Z",
+    "status": "New"
+  }
+]
